@@ -1,0 +1,141 @@
+/* PC、スマホ共通スタイル */
+* {
+  box-sizing: border-box;
+}
+
+p {
+  font-size: 15px;
+}
+
+body {
+  padding: 0px;
+  margin: 0px;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 18px;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px auto;
+  max-width: 960px;
+}
+
+.header-inner a {
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+h1 {
+  margin: 0 0 0 20px;
+  font-size: 34px;
+  border: 1px solid black;
+  padding: 0px 20px;
+}
+
+.home {
+  text-decoration: none;
+}
+
+nav .menu {
+  display: flex;
+  padding-left: 0;
+}
+
+nav li{
+  list-style: none;
+  margin: 0 20px;
+}
+
+nav a{
+  font-size: 34px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 34px;
+  text-align: center;
+  padding: 50px 0 30px;
+}
+
+p,li{
+  font-size: 18px;
+}
+
+.name {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+img {
+  margin: auto;
+  width: 100%;
+}
+
+.aboutcontent {
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 20px auto;
+  max-width: 960px;
+}
+
+.circle {
+  border-radius: 50%;
+  width: 280px;
+  height: 280px;
+}
+
+.profile-text {
+  margin: 0 auto;
+  padding: 0 20px
+}
+
+.works-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px auto;
+  max-width: 960px;
+}
+
+.item {
+  margin: 0 10px;
+  padding-bottom: 50px;
+  width: 30%;
+}
+
+
+footer p {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+@media screen and (max-width: 767px) {
+  h1 {
+    font-size : 30px
+  }
+
+  h2 {
+    padding: 30px 0 20px; 
+    font-size: 30px;
+  }
+
+  nav li {
+    margin: 0 10px;
+  }
+
+  nav a {
+    font-size: 21px;
+  }
+  .item {
+    width: 100%;
+    text-align: center;
+    padding-bottom: 30px;
+  }  
+}
